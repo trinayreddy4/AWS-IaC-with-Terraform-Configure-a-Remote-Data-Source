@@ -4,6 +4,3 @@
 .terraform.tfstate
 .terraform.tfstate.backup
 .terraformrc
-terraform.tfvars
-terraform.tfvars.json
-*.tfvars
